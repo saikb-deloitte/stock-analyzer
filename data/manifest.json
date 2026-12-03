@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T16:43:22.900830+00:00",
+  "updated": "2026-12-03T21:41:05.806365+00:00",
   "universe_size": 246,
   "success_count": 213,
   "failure_count": 33,
@@ -238,7 +238,7 @@
     "MULN": "no result",
     "NAKD": "no result",
     "NKLA": "no result",
-    "PTRA": "no result"
+    "PXD": "no result"
   },
-  "duration_s": 24.3
+  "duration_s": 17.5
 }
