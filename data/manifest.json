@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T11:09:49.744886+00:00",
+  "updated": "2026-12-04T22:05:13.388347+00:00",
   "universe_size": 246,
   "success_count": 213,
   "failure_count": 33,
@@ -220,8 +220,8 @@
   ],
   "failures": {
     "AGRX": "no result",
-    "ATNF": "no result",
     "AYRO": "no result",
+    "ATNF": "no result",
     "DFS": "no result",
     "EA": "no result",
     "EXPR": "no result",
@@ -238,7 +238,7 @@
     "MULN": "no result",
     "NAKD": "no result",
     "NKLA": "no result",
-    "PTRA": "no result"
+    "PXD": "no result"
   },
-  "duration_s": 16.4
+  "duration_s": 22.5
 }
