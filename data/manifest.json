@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T21:41:05.806365+00:00",
+  "updated": "2026-12-04T11:09:49.744886+00:00",
   "universe_size": 246,
   "success_count": 213,
   "failure_count": 33,
@@ -220,13 +220,13 @@
   ],
   "failures": {
     "AGRX": "no result",
-    "AYRO": "no result",
     "ATNF": "no result",
+    "AYRO": "no result",
     "DFS": "no result",
     "EA": "no result",
     "EXPR": "no result",
-    "GOEV": "no result",
     "GREE": "no result",
+    "GOEV": "no result",
     "HES": "no result",
     "HEXO": "no result",
     "IDEX": "no result",
@@ -238,7 +238,7 @@
     "MULN": "no result",
     "NAKD": "no result",
     "NKLA": "no result",
-    "PXD": "no result"
+    "PTRA": "no result"
   },
-  "duration_s": 17.5
+  "duration_s": 16.4
 }
