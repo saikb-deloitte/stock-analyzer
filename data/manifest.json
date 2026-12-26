@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T19:58:50.776145+00:00",
+  "updated": "2026-12-26T02:29:55.571132+00:00",
   "universe_size": 246,
   "success_count": 213,
   "failure_count": 33,
@@ -225,8 +225,8 @@
     "DFS": "no result",
     "EA": "no result",
     "EXPR": "no result",
-    "GREE": "no result",
     "GOEV": "no result",
+    "GREE": "no result",
     "HES": "no result",
     "HEXO": "no result",
     "IDEX": "no result",
@@ -240,5 +240,5 @@
     "NKLA": "no result",
     "PTRA": "no result"
   },
-  "duration_s": 16.3
+  "duration_s": 10.3
 }
