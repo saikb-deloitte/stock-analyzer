@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T02:31:08.674419+00:00",
+  "updated": "2026-12-28T23:54:16.446613+00:00",
   "universes": {
     "large_cap": 61,
     "tech": 31,
@@ -11,5 +11,5 @@
   },
   "unique_tickers": 138,
   "analyzed_ok": 136,
-  "duration_s": 72.7
+  "duration_s": 17.1
 }
