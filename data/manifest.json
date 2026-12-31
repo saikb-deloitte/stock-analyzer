@@ -1,12 +1,11 @@
 {
-  "updated": "2026-12-31T02:54:43.531693+00:00",
+  "updated": "2026-12-31T20:58:54.871394+00:00",
   "universe_size": 246,
-  "success_count": 213,
-  "failure_count": 33,
+  "success_count": 212,
+  "failure_count": 34,
   "tickers": [
     "AAPL",
     "ABBV",
-    "ABT",
     "ACB",
     "ADBE",
     "AEP",
@@ -219,6 +218,7 @@
     "ZTS"
   ],
   "failures": {
+    "ABT": "database is locked",
     "AGRX": "no result",
     "ATNF": "no result",
     "AYRO": "no result",
@@ -237,8 +237,7 @@
     "MMAT": "no result",
     "MULN": "no result",
     "NAKD": "no result",
-    "NKLA": "no result",
-    "PTRA": "no result"
+    "NKLA": "no result"
   },
-  "duration_s": 20.7
+  "duration_s": 21.5
 }
